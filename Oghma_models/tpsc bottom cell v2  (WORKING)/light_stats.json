@@ -1,0 +1,23 @@
+{
+	"icon":"json_file",
+	"segment0/light_frac_photon_generation":"0.000000e+00",
+	"segment0/J":"0.000000e+00",
+	"segment1/light_frac_photon_generation":"0.000000e+00",
+	"segment1/J":"0.000000e+00",
+	"segment2/light_frac_photon_generation":"0.000000e+00",
+	"segment2/J":"0.000000e+00",
+	"segment3/light_frac_photon_generation":"3.048667e-02",
+	"segment3/J":"8.404189e+00",
+	"segment4/light_frac_photon_generation":"0.000000e+00",
+	"segment4/J":"0.000000e+00",
+	"segment5/light_frac_photon_generation":"0.000000e+00",
+	"segment5/J":"0.000000e+00",
+	"segment6/light_frac_photon_generation":"9.647626e-01",
+	"segment6/J":"2.659539e+02",
+	"segment7/light_frac_photon_generation":"4.750714e-03",
+	"segment7/J":"1.309618e+00",
+	"segment8/light_frac_photon_generation":"0.000000e+00",
+	"segment8/J":"0.000000e+00",
+	"R":"1.365462e-01",
+	"T":"1.818588e-01" 
+}

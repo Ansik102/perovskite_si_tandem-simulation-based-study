@@ -1,0 +1,301 @@
+{
+	"plots": {
+		"icon_":"plot",
+		"segments":5,
+		"segment0": {
+			"name":"3d",
+			"icon":"plot",
+			"id":"288406ce088aa426",
+			"user_input": {
+				"enable_view_move":"true"
+				},
+			"config_2d": {
+				"trap_map": {
+					"trap_map_show_free_carriers":"true"
+					}
+				},
+			"config_3d": {
+				"view": {
+					"xRot":3.000000e+00,
+					"yRot":2.900000e+01,
+					"zRot":0.000000e+00,
+					"x_pos":-3.000000e-01,
+					"y_pos":-1.030000e+01,
+					"zoom":3.500000e+01,
+					"window_x":0.000000e+00,
+					"window_y":0.000000e+00,
+					"window_w":1.000000e+00,
+					"window_h":1.000000e+00
+					},
+				"background": {
+					"color_r":0.000000e+00,
+					"color_g":0.000000e+00,
+					"color_b":0.000000e+00,
+					"color_alpha":5.000000e-01
+					},
+				"objects": {
+					"render_grid":"true",
+					"render_fdtd_grid":"true",
+					"render_cords":"true",
+					"render_photons":"true",
+					"render_plot":"true",
+					"draw_device":"true",
+					"optical_mode":"true",
+					"plot_graph":"true",
+					"show_world_box":"false",
+					"show_electrical_box":"false",
+					"show_thermal_box":"false",
+					"show_optical_box":"false",
+					"show_detectors":"true",
+					"text":"true",
+					"dimensions":"false",
+					"stars_distance":false,
+					"transparent_objects":"false",
+					"draw_rays":"true",
+					"ray_solid_lines":"false",
+					"render_light_sources":"true",
+					"show_gl_lights":"false",
+					"show_buttons":"true",
+					"stars":"true",
+					"color_map":"Matlab jet"
+					}
+				}
+			},
+		"segment1": {
+			"name":"3d_small_0_0",
+			"icon":"plot",
+			"id":"2a48a4eaae6824e4",
+			"user_input": {
+				"enable_view_move":"true"
+				},
+			"config_2d": {
+				"trap_map": {
+					"trap_map_show_free_carriers":"true"
+					}
+				},
+			"config_3d": {
+				"view": {
+					"xRot":2.500000e+01,
+					"yRot":1.000000e+00,
+					"zRot":0.000000e+00,
+					"x_pos":0.000000e+00,
+					"y_pos":0.000000e+00,
+					"zoom":2.500000e+01,
+					"window_x":0.000000e+00,
+					"window_y":0.000000e+00,
+					"window_w":5.000000e-01,
+					"window_h":5.000000e-01
+					},
+				"background": {
+					"color_r":0.000000e+00,
+					"color_g":0.000000e+00,
+					"color_b":0.000000e+00,
+					"color_alpha":5.000000e-01
+					},
+				"objects": {
+					"render_grid":"true",
+					"render_fdtd_grid":"true",
+					"render_cords":"true",
+					"render_photons":"true",
+					"render_plot":"true",
+					"draw_device":"true",
+					"optical_mode":"true",
+					"plot_graph":"true",
+					"show_world_box":"false",
+					"show_electrical_box":"false",
+					"show_thermal_box":"false",
+					"show_optical_box":"false",
+					"show_detectors":"true",
+					"text":"true",
+					"dimensions":"false",
+					"stars_distance":false,
+					"transparent_objects":"false",
+					"draw_rays":"true",
+					"ray_solid_lines":"false",
+					"render_light_sources":"true",
+					"show_gl_lights":"false",
+					"show_buttons":"true",
+					"stars":"true",
+					"color_map":"Matlab jet"
+					}
+				}
+			},
+		"segment2": {
+			"name":"3d_small_0_1",
+			"icon":"plot",
+			"id":"6486cc046a644c46",
+			"user_input": {
+				"enable_view_move":"false"
+				},
+			"config_2d": {
+				"trap_map": {
+					"trap_map_show_free_carriers":"true"
+					}
+				},
+			"config_3d": {
+				"view": {
+					"xRot":3.000000e+00,
+					"yRot":1.000000e+00,
+					"zRot":1.000000e+00,
+					"x_pos":0.000000e+00,
+					"y_pos":0.000000e+00,
+					"zoom":2.500000e+01,
+					"window_x":0.000000e+00,
+					"window_y":5.000000e-01,
+					"window_w":5.000000e-01,
+					"window_h":5.000000e-01
+					},
+				"background": {
+					"color_r":0.000000e+00,
+					"color_g":0.000000e+00,
+					"color_b":0.000000e+00,
+					"color_alpha":5.000000e-01
+					},
+				"objects": {
+					"render_grid":"true",
+					"render_fdtd_grid":"true",
+					"render_cords":"true",
+					"render_photons":"true",
+					"render_plot":"true",
+					"draw_device":"true",
+					"optical_mode":"true",
+					"plot_graph":"true",
+					"show_world_box":"false",
+					"show_electrical_box":"false",
+					"show_thermal_box":"false",
+					"show_optical_box":"false",
+					"show_detectors":"true",
+					"text":"true",
+					"dimensions":"false",
+					"stars_distance":false,
+					"transparent_objects":"false",
+					"draw_rays":"true",
+					"ray_solid_lines":"false",
+					"render_light_sources":"true",
+					"show_gl_lights":"false",
+					"show_buttons":"true",
+					"stars":"true",
+					"color_map":"Matlab jet"
+					}
+				}
+			},
+		"segment3": {
+			"name":"3d_small_1_0",
+			"icon":"plot",
+			"id":"e2646848a6680446",
+			"user_input": {
+				"enable_view_move":"false"
+				},
+			"config_2d": {
+				"trap_map": {
+					"trap_map_show_free_carriers":"true"
+					}
+				},
+			"config_3d": {
+				"view": {
+					"xRot":9.000000e+01,
+					"yRot":0.000000e+00,
+					"zRot":0.000000e+00,
+					"x_pos":0.000000e+00,
+					"y_pos":0.000000e+00,
+					"zoom":2.500000e+01,
+					"window_x":5.000000e-01,
+					"window_y":0.000000e+00,
+					"window_w":5.000000e-01,
+					"window_h":5.000000e-01
+					},
+				"background": {
+					"color_r":0.000000e+00,
+					"color_g":0.000000e+00,
+					"color_b":0.000000e+00,
+					"color_alpha":5.000000e-01
+					},
+				"objects": {
+					"render_grid":"true",
+					"render_fdtd_grid":"true",
+					"render_cords":"true",
+					"render_photons":"true",
+					"render_plot":"true",
+					"draw_device":"true",
+					"optical_mode":"true",
+					"plot_graph":"true",
+					"show_world_box":"false",
+					"show_electrical_box":"false",
+					"show_thermal_box":"false",
+					"show_optical_box":"false",
+					"show_detectors":"true",
+					"text":"true",
+					"dimensions":"false",
+					"stars_distance":false,
+					"transparent_objects":"false",
+					"draw_rays":"true",
+					"ray_solid_lines":"false",
+					"render_light_sources":"true",
+					"show_gl_lights":"false",
+					"show_buttons":"true",
+					"stars":"true",
+					"color_map":"Matlab jet"
+					}
+				}
+			},
+		"segment4": {
+			"name":"3d_small_1_1",
+			"icon":"plot",
+			"id":"ea0ec4c04aec880e",
+			"user_input": {
+				"enable_view_move":"false"
+				},
+			"config_2d": {
+				"trap_map": {
+					"trap_map_show_free_carriers":"true"
+					}
+				},
+			"config_3d": {
+				"view": {
+					"xRot":3.000000e+00,
+					"yRot":9.000000e+01,
+					"zRot":0.000000e+00,
+					"x_pos":0.000000e+00,
+					"y_pos":0.000000e+00,
+					"zoom":2.500000e+01,
+					"window_x":5.000000e-01,
+					"window_y":5.000000e-01,
+					"window_w":5.000000e-01,
+					"window_h":5.000000e-01
+					},
+				"background": {
+					"color_r":0.000000e+00,
+					"color_g":0.000000e+00,
+					"color_b":0.000000e+00,
+					"color_alpha":5.000000e-01
+					},
+				"objects": {
+					"render_grid":"true",
+					"render_fdtd_grid":"true",
+					"render_cords":"true",
+					"render_photons":"true",
+					"render_plot":"true",
+					"draw_device":"true",
+					"optical_mode":"true",
+					"plot_graph":"true",
+					"show_world_box":"false",
+					"show_electrical_box":"false",
+					"show_thermal_box":"false",
+					"show_optical_box":"false",
+					"show_detectors":"true",
+					"text":"true",
+					"dimensions":"false",
+					"stars_distance":false,
+					"transparent_objects":"false",
+					"draw_rays":"true",
+					"ray_solid_lines":"false",
+					"render_light_sources":"true",
+					"show_gl_lights":"false",
+					"show_buttons":"true",
+					"stars":"true",
+					"color_map":"Matlab jet"
+					}
+				}
+			}
+		}
+}
